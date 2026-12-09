@@ -231,7 +231,7 @@
     });
   }
 
-  function renderCredentials(certifications, achievements, certificationsDriveUrl) {
+  function renderCredentials(certifications, achievements) {
     const container = document.getElementById("credentials-grid");
     if (!container) return;
 
@@ -243,7 +243,10 @@
             <span class="cred-title">${escapeHtml(c.title)}</span>
             <span class="cred-issuer">${escapeHtml(c.issuer)}</span>
           </div>
-          <span class="cred-type-badge">${escapeHtml(c.type)}</span>
+          <div class="cred-actions">
+            ${c.url ? `<a href="${escapeHtml(c.url)}" target="_blank" rel="noopener noreferrer" class="project-link">View &nearr;</a>` : ""}
+            <span class="cred-type-badge">${escapeHtml(c.type)}</span>
+          </div>
         </li>
       `
       )
@@ -263,20 +266,10 @@
       )
       .join("");
 
-    const driveLinkHtml = certificationsDriveUrl
-      ? `<div class="cred-footer">
-           <a href="${escapeHtml(certificationsDriveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
-             <span>View All Certificates (Drive)</span>
-             <span aria-hidden="true">&nearr;</span>
-           </a>
-         </div>`
-      : "";
-
     container.innerHTML = `
       <div class="cyber-card panel">
         <h3 class="panel-title font-display">Certifications &amp; Workshops</h3>
         <ul class="cred-list">${certItems}</ul>
-        ${driveLinkHtml}
       </div>
       <div class="cyber-card panel">
         <h3 class="panel-title font-display">Achievements &amp; Participation</h3>
@@ -472,7 +465,7 @@
     renderEducation(data.education);
     renderSkills(data.skillCategories);
     renderProjects(data.projects);
-    renderCredentials(data.certifications, data.achievements, data.certificationsDriveUrl);
+    renderCredentials(data.certifications, data.achievements);
     renderInterests(data.interests, data.additionalExperience);
     renderContact(data);
     initTypewriter(data.profile.typingWords);
