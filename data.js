@@ -22,8 +22,7 @@ window.PORTFOLIO_DATA = {
     location: "Tamil Nadu, India",
     availability: "Open to Hackathons & Collaborations",
     profilePhoto: "./profile.jpg",
-    // Add your PDF file (e.g. "./resume.pdf") when ready
-    resumeUrl: "",
+    resumeUrl: "./resume.pdf",
     floatingBadges: ["Python", "AI & DS", "Computer Vision"]
   },
 
@@ -122,32 +121,28 @@ window.PORTFOLIO_DATA = {
   projects: [
     {
       category: "Artificial Intelligence / Sustainability / Web App",
-      title: "EcoTransform AI",
-      status: "Qualified – Compute 50, PSG Tech",
-      summary: "An AI-powered sustainability platform designed to help users understand waste management and estimate environmental benefits associated with recycling, reuse, and upcycling.",
+      title: "EcoTransform AI – Sustainability Impact Calculator",
+      status: "Top 20 Finalist · Compute 50 (PSG College of Technology)",
+      summary: "Sustainability web prototype estimating environmental impact from waste and material choices.",
       features: [
-        "AI-assisted material identification",
-        "Sustainability impact dashboard",
-        "Estimated environmental savings",
-        "Waste management insights",
-        "Material analysis and history"
+        "Contributed to website and GitHub updates, workflow testing, and error identification",
+        "Prompt-guided AI corrections using Antigravity for AI-assisted prototyping",
+        "Demo-video preparation and presentation slides",
+        "Top 20 Finalist at Compute 50 (PSG College of Technology)"
       ],
-      // Verify exact stack from the GitHub repository if needed
-      tags: ["AI", "Sustainability", "Web Application"],
+      tags: ["AI-Assisted Prototyping", "Antigravity", "Sustainability", "Web Prototype"],
       repoUrl: "https://github.com/sabarishj04/ecotransform-ai",
       liveUrl: "https://ecotransform-ai.onrender.com/"
     },
     {
       category: "Artificial Intelligence / Computer Vision / Traffic",
-      title: "FlowGuard AI",
+      title: "FlowGuard AI – Intelligent Traffic Management & Road Safety",
       status: "Live Prototype",
-      summary: "An intelligent traffic monitoring platform designed to analyze vehicle movement, monitor traffic density, and provide road safety insights using computer vision.",
+      summary: "Software-based traffic-monitoring and road-safety prototype exploring vehicle detection and tracking, traffic-density monitoring, and safety-oriented decision support.",
       features: [
-        "Vehicle detection and tracking",
-        "Traffic density analysis",
-        "Traffic monitoring dashboard",
-        "Video-based traffic analysis",
-        "Incident monitoring capabilities"
+        "Vehicle detection and tracking with YOLOv8, OpenCV, and ByteTrack",
+        "Traffic-density monitoring and safety-oriented decision support",
+        "Interactive dashboard built with Streamlit, Plotly, and SQLite"
       ],
       tags: ["Python", "Streamlit", "YOLOv8", "OpenCV", "ByteTrack", "Plotly", "SQLite"],
       repoUrl: "https://github.com/sabarishj04/flowguard-ai",
@@ -155,16 +150,15 @@ window.PORTFOLIO_DATA = {
     },
     {
       category: "AI Hackathon Project / Web Application",
-      title: "SeatSmart AI",
-      status: "Hackathon Project",
-      summary: "An AI-assisted examination seating arrangement system designed to simplify examination management through automated seating generation and invigilator allocation.",
+      title: "SeatSmart AI – Examination Seating Prototype",
+      status: "Prototype / Concept Stage",
+      summary: "AI-assisted prototype concept with teacher/student portals and a seating-generation workflow.",
       features: [
         "Teacher and student portals",
-        "Automated seating arrangement generation",
-        "Invigilator allocation",
-        "Examination management support"
+        "Automated seating-generation workflow concept",
+        "Invigilator allocation and exam management exploration"
       ],
-      tags: ["AI-Assisted", "Web Application", "Automation"],
+      tags: ["AI-Assisted", "Prototype", "Web Application"],
       repoUrl: "https://github.com/sabarishj04/seatsmart-ai",
       liveUrl: ""
     },
@@ -184,21 +178,29 @@ window.PORTFOLIO_DATA = {
   ],
 
   certifications: [
-    { title: "Introduction to Large Language Models", issuer: "Google Cloud", type: "Certification", url: "" },
-    { title: "Introduction to Generative AI", issuer: "Google Cloud", type: "Certification", url: "" },
-    { title: "Introduction to Responsible AI", issuer: "Simplilearn", type: "Certification", url: "" },
-    { title: "C Programming Basics", issuer: "Simplilearn", type: "Certification", url: "" },
+    { title: "Introduction to Large Language Models", issuer: "Google Cloud", type: "Course", url: "" },
+    { title: "Introduction to Generative AI", issuer: "Google Cloud", type: "Course", url: "" },
+    { title: "Introduction to Generative AI and Agents", issuer: "Microsoft Learn", type: "Course", url: "" },
+    { title: "Introduction to AI Concepts", issuer: "Microsoft Learn", type: "Course", url: "" },
+    { title: "Gemini Certified Student (K12)", issuer: "Google for Education", type: "Credential", url: "" },
     { title: "IBM AI Fundamentals Badge", issuer: "IBM", type: "Badge", url: "" },
-    { title: "AI-Enabled Learning Workshop", issuer: "Neuroverse'26", type: "Workshop", url: "" },
-    { title: "AI-Agent Workshop", issuer: "Neuroverse'26", type: "Workshop", url: "" }
+    { title: "Data Fundamentals", issuer: "IBM SkillsBuild", type: "Badge", url: "" },
+    { title: "MATLAB Onramp", issuer: "MathWorks", type: "Course", url: "" },
+    { title: "Introduction to Responsible AI", issuer: "Simplilearn SkillUp", type: "Course", url: "" },
+    { title: "C Programming Basics", issuer: "Simplilearn SkillUp", type: "Course", url: "" },
+    { title: "Anatomy of an AI Agent Hijack: Breaking Multi-Agent Workflows", issuer: "EC-Council", type: "Course", url: "" },
+    { title: "AI|E Workshop", issuer: "EC-Council", type: "Workshop", url: "" },
+    { title: "AI-Agent Workshop", issuer: "Neuroverse'26, KPRIET", type: "Workshop", url: "" },
+    { title: "AI-Enabled Learning Workshop", issuer: "Neuroverse'26, KPRIET", type: "Workshop", url: "" },
+    { title: "Neuroverse'26 Participation", issuer: "KPRIET", type: "Participation", url: "" }
   ],
 
   achievements: [
-    { title: "Compute 50 – PSG Tech", detail: "Project qualification with EcoTransform AI", type: "Qualification" },
+    { title: "Compute 50 – PSG College of Technology", detail: "Top 20 Finalist with EcoTransform AI (Round 1 e-certificate & Round 2/final-round physical certificate)", type: "Finalist" },
     { title: "NSIC Winner – 2019", detail: "Competition recognition", type: "Award" },
-    { title: "AI Hackathon", detail: "College-level hackathon participation", type: "Participation" },
+    { title: "Hands-Only CPR Training", detail: "Participation certificate (American Heart Association)", type: "Participation" },
+    { title: "College-Level AI Hackathon", detail: "Hackathon participation", type: "Participation" },
     { title: "Observation Report – Elektrotec 2026", detail: "Technical observation report", type: "Participation" },
-    { title: "CPR Training", detail: "Emergency response training session", type: "Participation" },
     { title: "Chess", detail: "Competitive chess participation", type: "Participation" }
   ],
 

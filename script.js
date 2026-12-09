@@ -260,7 +260,7 @@
             <span class="cred-title">${escapeHtml(a.title)}</span>
             <span class="cred-issuer">${escapeHtml(a.detail)}</span>
           </div>
-          <span class="cred-type-badge ${a.type === "Award" || a.type === "Qualification" ? "award" : ""}">${escapeHtml(a.type)}</span>
+          <span class="cred-type-badge ${a.type === "Award" || a.type === "Qualification" || a.type === "Finalist" ? "award" : ""}">${escapeHtml(a.type)}</span>
         </li>
       `
       )
