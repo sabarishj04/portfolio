@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sabarish J | AI &amp; Data Science Portfolio</title>
+  <meta
+    name="description"
+    content="Personal developer portfolio of Sabarish J — B.Tech Artificial Intelligence and Data Science student at KPR Institute of Engineering and Technology."
+  />
+  <meta property="og:title" content="Sabarish J | AI &amp; Data Science Portfolio" />
+  <meta
+    property="og:description"
+    content="Explore projects, technical skills, certifications, and achievements of Sabarish J."
+  />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0b0f14" />
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%2334d399'/%3E%3Cstop offset='100%25' stop-color='%2338bdf8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='%230b0f14'/%3E%3Crect x='3' y='3' width='58' height='58' rx='13' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' fill='url(%23g)' font-family='sans-serif' font-weight='700' font-size='26'%3ESJ%3C/text%3E%3C/svg%3E"
+  />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <div class="cosmic-backdrop" aria-hidden="true"></div>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <nav class="container site-navbar" aria-label="Primary navigation">
+      <a href="#home" class="brand-link" id="nav-brand">
+        <span class="brand-mark" id="brand-mark" aria-hidden="true">SJ</span>
+        <span class="brand-text" id="brand-text">Sabarish J</span>
+      </a>
+
+      <button
+        type="button"
+        id="mobile-menu-btn"
+        class="mobile-menu-btn"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="nav-menu"
+      >
+        <span class="menu-icon-bar"></span>
+        <span class="menu-icon-bar"></span>
+        <span class="menu-icon-bar"></span>
+      </button>
+
+      <ul id="nav-menu" class="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#credentials" class="nav-link">Credentials</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow" id="hero-eyebrow">EXPLORE. LEARN. INNOVATE.</p>
+
+          <h1 class="hero-name font-display" id="hero-name">
+            <span class="hero-name-first" id="hero-first-name">SABARISH</span>
+            <span class="hero-name-last" id="hero-last-name">J</span>
+          </h1>
+
+          <p class="hero-subtitle font-display" id="hero-subtitle">
+            <span id="hero-role">B.Tech AI &amp; Data Science Student</span>
+            <span class="hero-role-divider" aria-hidden="true">&bull;</span>
+            <span class="typing-wrapper">
+              <span id="typing-text" class="gradient-text"></span><span class="typing-cursor" aria-hidden="true">|</span>
+            </span>
+          </p>
+
+          <p class="hero-bio" id="hero-bio"></p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">
+              <span>View Projects</span>
+              <span aria-hidden="true">&rarr;</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Get in Touch</span>
+            </a>
+            <a href="#contact" id="hero-resume-btn" class="btn btn-ghost">
+              <span>Resume</span>
+              <span aria-hidden="true">&nearr;</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="portrait-stage" id="portrait-stage">
+            <div class="portrait-halo">
+              <div class="portrait-inner" id="portrait-container">
+                <img src="./profile.jpg" alt="Portrait of Sabarish J" />
+              </div>
+
+              <div class="portrait-tag-pill tag-top-left float-badge" aria-hidden="true">
+                <span class="portrait-tag-icon text-emerald">&lt;/&gt;</span>
+                <span class="portrait-tag-label" id="badge-1">Python</span>
+              </div>
+              <div class="portrait-tag-pill tag-top-right float-badge float-badge-delay-1" aria-hidden="true">
+                <span class="portrait-tag-icon text-blue">&#9670;</span>
+                <span class="portrait-tag-label" id="badge-2">AI &amp; DS</span>
+              </div>
+              <div class="portrait-tag-pill tag-mid-right float-badge float-badge-delay-2" aria-hidden="true">
+                <span class="portrait-tag-icon text-emerald">&#9673;</span>
+                <span class="portrait-tag-label" id="badge-3">Computer Vision</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Identity Card -->
+          <div class="cyber-card identity-card" id="identity-card">
+            <div class="identity-card-header">
+              <span>DEVELOPER PROFILE</span>
+              <span class="status-pill">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span id="availability-text">Open to Hackathons &amp; Collaborations</span>
+              </span>
+            </div>
+            <div class="identity-card-main">
+              <div class="identity-card-mark font-display" id="identity-mark">SJ</div>
+              <div>
+                <div class="identity-card-name font-display" id="identity-name">Sabarish J</div>
+                <div class="identity-card-motto" id="identity-tagline">Explore. Learn. Innovate.</div>
+              </div>
+            </div>
+            <div class="identity-card-footer">
+              <span id="identity-location">Tamil Nadu, India</span>
+              <span id="identity-role-short">KPR Institute of Engineering &amp; Technology</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="hero-scroll-hint" aria-label="Scroll to About section">
+        <span class="hero-scroll-wheel" aria-hidden="true"></span>
+        <span>SCROLL TO EXPLORE</span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">01 / ABOUT ME</span>
+          <h2 class="section-title font-display">Who I Am &amp; <span class="gradient-text">What I Build</span></h2>
+          <p class="section-subtitle">
+            First-year Artificial Intelligence &amp; Data Science student learning by building practical software and AI prototypes.
+          </p>
+        </div>
+
+        <div class="about-grid" id="about-grid"></div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">02 / EDUCATION</span>
+          <h2 class="section-title font-display">Academic <span class="gradient-text">Background</span></h2>
+          <p class="section-subtitle">
+            Current undergraduate studies and foundational academic milestones.
+          </p>
+        </div>
+
+        <div class="education-grid" id="education-grid"></div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">03 / TECHNICAL SKILLS</span>
+          <h2 class="section-title font-display">Skills &amp; <span class="gradient-text">Tooling</span></h2>
+          <p class="section-subtitle">
+            Languages, AI &amp; data science foundations, development tools, and project technologies I work with.
+          </p>
+        </div>
+
+        <div class="skills-categories-grid" id="skills-categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">04 / FEATURED PROJECTS</span>
+          <h2 class="section-title font-display">Selected <span class="gradient-text">Projects</span></h2>
+          <p class="section-subtitle">
+            Click any project card to expand key features, stack details, and outcomes.
+          </p>
+        </div>
+
+        <div id="projects-grid" class="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications, Workshops & Achievements Section -->
+    <section id="credentials" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">05 / CREDENTIALS &amp; MILESTONES</span>
+          <h2 class="section-title font-display">Certifications, Workshops &amp; <span class="gradient-text">Achievements</span></h2>
+          <p class="section-subtitle">
+            Verified learning, technical workshops, hackathon participation, and recognition.
+          </p>
+        </div>
+
+        <div class="credentials-grid" id="credentials-grid"></div>
+      </div>
+    </section>
+
+    <!-- Areas of Interest & Additional Experience Section -->
+    <section id="interests" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">06 / INTERESTS &amp; ACTIVITY</span>
+          <h2 class="section-title font-display">Areas of Interest &amp; <span class="gradient-text">Community</span></h2>
+          <p class="section-subtitle">
+            Topics I am actively exploring alongside technical community engagement.
+          </p>
+        </div>
+
+        <div class="credentials-grid" id="interests-grid"></div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">07 / GET IN TOUCH</span>
+          <h2 class="section-title font-display">Let&apos;s <span class="gradient-text">Connect</span></h2>
+          <p class="section-subtitle">
+            Open to hackathons, student technical collaborations, and learning opportunities.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form id="contact-form" class="cyber-card panel contact-form" novalidate>
+            <h3 class="panel-title font-display">Send a Message</h3>
+
+            <div class="form-group">
+              <label for="sender-name" class="form-label">Name</label>
+              <input
+                type="text"
+                id="sender-name"
+                name="name"
+                class="cyber-input"
+                placeholder="Your name"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-email" class="form-label">Email</label>
+              <input
+                type="email"
+                id="sender-email"
+                name="email"
+                class="cyber-input"
+                placeholder="you@example.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="sender-message" class="form-label">Message</label>
+              <textarea
+                id="sender-message"
+                name="message"
+                rows="4"
+                class="cyber-input"
+                placeholder="Share a hackathon idea, collaboration, or question..."
+                required
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">
+              <span>Compose Email</span>
+              <span aria-hidden="true">&rarr;</span>
+            </button>
+
+            <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="cyber-card panel contact-hub">
+            <div>
+              <h3 class="panel-title font-display">Direct Channels</h3>
+              <p class="contact-hub-note">
+                Reach out directly via email or connect with me on GitHub and LinkedIn.
+              </p>
+
+              <div id="direct-contact-list" class="direct-contact-list"></div>
+            </div>
+
+            <div>
+              <h4 class="social-heading">Profiles &amp; Resume</h4>
+              <div id="platform-links" class="platform-links"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">
+        &copy; <span id="footer-year">2026</span> <span id="footer-name">Sabarish J</span>. Built with semantic HTML, CSS &amp; JavaScript.
+      </p>
+      <div class="footer-links" id="footer-social-links"></div>
+    </div>
+  </footer>
+
+  <script src="./data.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
