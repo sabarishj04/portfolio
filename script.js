@@ -231,7 +231,7 @@
     });
   }
 
-  function renderCredentials(certifications, achievements) {
+  function renderCredentials(certifications, achievements, certificationsDriveUrl) {
     const container = document.getElementById("credentials-grid");
     if (!container) return;
 
@@ -263,10 +263,20 @@
       )
       .join("");
 
+    const driveLinkHtml = certificationsDriveUrl
+      ? `<div class="cred-footer">
+           <a href="${escapeHtml(certificationsDriveUrl)}" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+             <span>View All Certificates (Drive)</span>
+             <span aria-hidden="true">&nearr;</span>
+           </a>
+         </div>`
+      : "";
+
     container.innerHTML = `
       <div class="cyber-card panel">
         <h3 class="panel-title font-display">Certifications &amp; Workshops</h3>
         <ul class="cred-list">${certItems}</ul>
+        ${driveLinkHtml}
       </div>
       <div class="cyber-card panel">
         <h3 class="panel-title font-display">Achievements &amp; Participation</h3>
@@ -462,7 +472,7 @@
     renderEducation(data.education);
     renderSkills(data.skillCategories);
     renderProjects(data.projects);
-    renderCredentials(data.certifications, data.achievements);
+    renderCredentials(data.certifications, data.achievements, data.certificationsDriveUrl);
     renderInterests(data.interests, data.additionalExperience);
     renderContact(data);
     initTypewriter(data.profile.typingWords);

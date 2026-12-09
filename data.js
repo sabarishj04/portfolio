@@ -183,6 +183,8 @@ window.PORTFOLIO_DATA = {
     }
   ],
 
+  certificationsDriveUrl: "https://drive.google.com/drive/folders/1MNAooJzHjUAEtRx5F9kh_-4mlFX7uMkZ",
+
   certifications: [
     { title: "Introduction to Large Language Models", issuer: "Google Cloud", type: "Certification", url: "" },
     { title: "Introduction to Generative AI", issuer: "Google Cloud", type: "Certification", url: "" },
