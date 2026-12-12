@@ -60,7 +60,7 @@ window.PORTFOLIO_DATA = {
       badge: "First Year • Current",
       degree: "B.Tech – Artificial Intelligence and Data Science",
       institution: "KPR Institute of Engineering and Technology",
-      meta: "Expected Graduation: [Add Graduation Year]"
+      meta: "Status: Pursuing (First Year)"
     },
     {
       badge: "HSC",

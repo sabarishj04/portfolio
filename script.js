@@ -326,9 +326,14 @@
     if (platformsEl) {
       platformsEl.innerHTML = contact.platforms
         .map((p) => {
-          const href = p.short === "CV" && data.profile.resumeUrl ? data.profile.resumeUrl : p.url;
+          const isResume = p.short === "CV" && Boolean(data.profile.resumeUrl);
+          const href = isResume ? data.profile.resumeUrl : p.url;
           const isExternal = /^https?:\/\//i.test(href);
-          const attrs = isExternal ? `target="_blank" rel="noopener noreferrer"` : "";
+          const attrs = isResume
+            ? `download="" target="_blank" rel="noopener noreferrer"`
+            : isExternal
+              ? `target="_blank" rel="noopener noreferrer"`
+              : "";
           return `
             <a href="${escapeHtml(href)}" ${attrs} class="platform-link-card">
               <div class="platform-short">${escapeHtml(p.short)}</div>
