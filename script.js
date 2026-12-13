@@ -255,12 +255,15 @@
     const achItems = achievements
       .map(
         (a) => `
-        <li class="cred-item">
-          <div>
-            <span class="cred-title">${escapeHtml(a.title)}</span>
+        <li class="cred-item${a.featured ? " featured" : ""}">
+          <div class="cred-info">
+            <div class="cred-title-row">
+              <span class="cred-title">${escapeHtml(a.title)}</span>
+              ${a.year ? `<span class="cred-year">${escapeHtml(a.year)}</span>` : ""}
+            </div>
             <span class="cred-issuer">${escapeHtml(a.detail)}</span>
           </div>
-          <span class="cred-type-badge ${a.type === "Award" || a.type === "Qualification" || a.type === "Finalist" ? "award" : ""}">${escapeHtml(a.type)}</span>
+          <span class="cred-type-badge ${a.type === "Award" || a.type === "Qualification" || a.type === "Finalist" || a.type === "Top 3 Team Achievement" ? "award" : ""}">${escapeHtml(a.type)}</span>
         </li>
       `
       )

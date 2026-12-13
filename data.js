@@ -197,7 +197,13 @@ window.PORTFOLIO_DATA = {
 
   achievements: [
     { title: "Compute 50 – PSG College of Technology", detail: "Top 20 Finalist with EcoTransform AI (Round 1 e-certificate & Round 2/final-round physical certificate)", type: "Finalist" },
-    { title: "NSIC Winner – 2019", detail: "Competition recognition", type: "Award" },
+    {
+      title: "National Student Innovation Challenge (NSIC)",
+      year: "2019–2020",
+      detail: "Recognized among the Top 3 winning teams in the National Student Innovation Challenge (NSIC) and awarded a trophy as a team achievement. The exact position among the three teams was not announced.",
+      type: "Top 3 Team Achievement",
+      featured: true
+    },
     { title: "Hands-Only CPR Training", detail: "Participation certificate (American Heart Association)", type: "Participation" },
     { title: "College-Level AI Hackathon", detail: "Hackathon participation", type: "Participation" },
     { title: "Observation Report – Elektrotec 2026", detail: "Technical observation report", type: "Participation" },

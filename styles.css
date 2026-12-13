@@ -1134,6 +1134,32 @@ body {
   gap: 0.5rem;
 }
 
+.cred-item.featured {
+  border-color: rgba(16, 185, 129, 0.42);
+  background: linear-gradient(135deg, rgba(16, 185, 129, 0.08), rgba(11, 15, 20, 0.85));
+}
+
+.cred-info {
+  flex: 1 1 260px;
+}
+
+.cred-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.cred-year {
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--blue);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.25);
+  border-radius: 999px;
+  padding: 0.1rem 0.5rem;
+}
+
 .cred-title {
   font-size: 0.9rem;
   font-weight: 600;
