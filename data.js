@@ -205,9 +205,7 @@ window.PORTFOLIO_DATA = {
       featured: true
     },
     { title: "Hands-Only CPR Training", detail: "Participation certificate (American Heart Association)", type: "Participation" },
-    { title: "College-Level AI Hackathon", detail: "Hackathon participation", type: "Participation" },
-    { title: "Observation Report – Elektrotec 2026", detail: "Technical observation report", type: "Participation" },
-    { title: "Chess", detail: "Competitive chess participation", type: "Participation" }
+    { title: "College-Level AI Hackathon", detail: "Hackathon participation", type: "Participation" }
   ],
 
   interests: [
